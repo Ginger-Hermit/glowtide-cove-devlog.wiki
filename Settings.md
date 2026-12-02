@@ -8,4 +8,5 @@ Open the Settings button to change these. They save between visits.
 | **Appearance** | Menu colors, text size, see-through menus |
 | **Accessibility** | Less motion, high contrast, easier font, sound captions |
 
-**Less motion** slows the moving water and lights. It helps, but we can't promise the game is safe for everyone.
+> [!WARNING]
+> **Less motion** slows the moving water and lights. It helps, but we can't promise the game is safe for everyone.

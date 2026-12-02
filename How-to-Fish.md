@@ -6,13 +6,13 @@
 4. **Fill the catch bar.** It fills slowly by itself. Clicking helps.
 5. **Land the fish!** It goes in your Fish Book.
 
-## Tips
+> [!TIP]
+> Click at a steady pace, and be patient with rare fish.
 
-| Do | Don't |
-|---|---|
-| Click at a steady pace | Spam-click. You'll see **"Slow down!"**, the bar turns red, and the fish can escape. |
-| Be patient with rare fish | Stop clicking. If you wait too long, the fish gets away. |
+> [!WARNING]
+> **Don't spam-click!** You'll see **"Slow down!"**, the bar turns red, and the fish can escape. Stop clicking for too long and it gets away too.
 
-- Want to stop? Press **Cancel** (see [Controls](Controls)).
-- After each catch there's a short wait before the next cast.
-- Fell in? Use the **Climb out** button at the ladders.
+> [!NOTE]
+> - Want to stop? Press **Cancel** (see [Controls](Controls)).
+> - After each catch there's a short wait before the next cast.
+> - Fell in? Use the **Climb out** button at the ladders.

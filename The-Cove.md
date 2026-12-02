@@ -12,7 +12,8 @@
 
 Four worms live near the spawn. They sway, watch you walk by and fall asleep when no one is near.
 
-**JojoFluffy** can talk. Walk up and say hi.
+> [!TIP]
+> **JojoFluffy** can talk. Walk up and say hi.
 
 ## Leaderboards
 
