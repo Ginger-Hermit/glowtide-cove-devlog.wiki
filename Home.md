@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Ginger-Hermit/glowtide-cove-devlog/main/banner.svg" alt="Glowtide Cove" width="100%">
+﻿<img src="https://raw.githubusercontent.com/Ginger-Hermit/glowtide-cove-devlog/main/banner.svg" alt="Glowtide Cove" width="100%">
 
 ![Dev blog](https://img.shields.io/badge/dev-blog-7ef9ff?style=for-the-badge&labelColor=0b1030)
 ![Status](https://img.shields.io/badge/status-in%20development-c9a7ff?style=for-the-badge&labelColor=0b1030)
@@ -39,7 +39,7 @@ Glowtide Cove is a relaxed, semi-AFK fishing game for Roblox, set in a moonlit s
 | | |
 |---|---|
 | Days of work so far | **5** |
-| Bugs found in the big test | **4** (all fixed) |
+| Bugs found in the big test | **5** (all fixed) |
 | Seabed pieces before / after merging | **7,000 / 500** |
 | Frame rate before / after | **16 / 47 FPS** |
 | Spawn parts that nearly got lost | **847** |

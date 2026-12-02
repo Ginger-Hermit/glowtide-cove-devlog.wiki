@@ -1,4 +1,4 @@
-# Timeline
+﻿# Timeline
 
 ## Day 1: 29 November
 
@@ -35,7 +35,7 @@
 **Bug hunt day.**
 
 - Ran a 6-round bug test: fishing, saving, menus, map, staff and lag.
-- Found 4 bugs and fixed all 4.
+- Found 5 bugs and fixed all 5.
 - Tried hard to escape the map. Nobody got out.
 - A "dumb kid" test: 198 random button presses in 12 seconds. Nothing broke.
 
