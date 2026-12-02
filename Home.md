@@ -1,8 +1,9 @@
 <div align="center">
 
-# Glowtide Cove Wiki
+<img src="https://raw.githubusercontent.com/Ginger-Hermit/glowtide-cove-devlog/main/banner.svg" alt="Glowtide Cove" width="100%">
 
-**A relaxed fishing game in a moonlit sea cave.**
+![Wiki](https://img.shields.io/badge/player-wiki-7ef9ff?style=for-the-badge&labelColor=0b1030)
+![Status](https://img.shields.io/badge/status-in%20development-c9a7ff?style=for-the-badge&labelColor=0b1030)
 
 *The game is still in development and private, so things may change.*
 
