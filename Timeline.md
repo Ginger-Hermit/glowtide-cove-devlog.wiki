@@ -60,3 +60,36 @@
 
 > [!WARNING]
 > A beach change flooded the dock by accident. Now the dock is off-limits unless the creator asks.
+
+## Day 6: 3 December (evening)
+
+**Big tidy-up behind the scenes.**
+
+- The main game script was split into four parts: shared data, map, saving and fishing.
+- The staff menu got split up too, with grouped tools and a new log screen.
+- New **Hours** leaderboard: it counts how long you've played, with week and month tabs.
+- A new wipe screen with a "pick everything" switch.
+- Testers can now wipe **their own** test data from Settings.
+- Staff rank icons were removed. Tags are now just the rank name and username, bigger.
+- Idle players get rejoined automatically after 18 minutes.
+
+> [!NOTE]
+> Three sets of rank icons were tried. None fit, so they're gone. Plain text looked cleaner.
+
+## Day 7: 4 December
+
+**Going deeper.**
+
+- The sea floor dropped from about 11 to 23 studs deep.
+- Poles, the net and the dock tentacle were stretched down to the new floor.
+- About 300 buried plants and props were cleaned up.
+- Underwater fog was tried, and the surface fog went back to the old look.
+- Staff menus now fit on phones.
+- On phones, you stop walking while the catch bar is open, so a stray thumb doesn't drag you off the dock.
+- Started a new seabed creature in Blender: a grumpy green box with crooked teeth.
+- Cleared about 23,000 old backup pieces out of the game, so Studio opens faster.
+- A second test marathon: code review, every rarity and rod, lag, controller and leaving mid-catch.
+- 7 bugs fixed, including the rod held like a spear and better rods not being faster.
+
+> [!TIP]
+> Fog in Roblox doesn't show underwater. That took a few tries to find out.

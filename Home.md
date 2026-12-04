@@ -2,7 +2,7 @@
 
 ![Dev blog](https://img.shields.io/badge/dev-blog-7ef9ff?style=for-the-badge&labelColor=0b1030)
 ![Status](https://img.shields.io/badge/status-in%20development-c9a7ff?style=for-the-badge&labelColor=0b1030)
-![Days](https://img.shields.io/badge/covers-29%20Nov%20%E2%80%93%203%20Dec-ffd27e?style=for-the-badge&labelColor=0b1030)
+![Days](https://img.shields.io/badge/covers-29%20Nov%20%E2%80%93%204%20Dec-ffd27e?style=for-the-badge&labelColor=0b1030)
 
 # Welcome to the Glowtide Cove dev blog
 
@@ -18,7 +18,7 @@ Glowtide Cove is a relaxed, semi-AFK fishing game for Roblox, set in a moonlit s
 | [Timeline](Timeline) | Day-by-day: what happened on each day |
 | [Building the World](Building-the-World) | The cave, the ocean, the spawn, the dock and making the map run faster |
 | [Making the Gameplay](Making-the-Gameplay) | Casting, the catch bar, settings, music and the talking worms |
-| [Testing and Bugs](Testing-and-Bugs) | Lag tests, the big bug hunt, phones and consoles |
+| [Testing and Bugs](Testing-and-Bugs) | Lag tests, two bug hunts, phones, consoles and controllers |
 | [Security and Saving](Security-and-Saving) | Stopping cheaters and keeping player progress safe |
 | [Staff Tools](Staff-Tools) | Ranks, tags and tools for the team |
 | [Mistakes and Lessons](Mistakes-and-Lessons) | Everything that went wrong, and the rules we made |
@@ -38,8 +38,11 @@ Glowtide Cove is a relaxed, semi-AFK fishing game for Roblox, set in a moonlit s
 
 | | |
 |---|---|
-| Days of work so far | **5** |
+| Days of work so far | **6** |
 | Bugs found in the big test | **5** (all fixed) |
+| Bugs found in the second test | **7** (all fixed) |
+| Internet speeds tested | **6** |
+| Old backup pieces cleared | **about 23,000** |
 | Seabed pieces before / after merging | **7,000 / 500** |
 | Frame rate before / after | **16 / 47 FPS** |
 | Spawn parts that nearly got lost | **847** |

@@ -1,4 +1,4 @@
-# Mistakes and Lessons
+﻿# Mistakes and Lessons
 
 Every mistake turned into a rule.
 
@@ -23,6 +23,8 @@ Every mistake turned into a rule.
 | Water looked wrong in a test | Match graphics settings |
 | Only the sea view was checked | Check every side |
 | Play got stuck for ages | Find out why, don't just retry |
+| Fake lag from an old test was left switched on | Check test settings before and after |
+| Old backups piled up until Studio was slow to open | Clear out backups once they're safe in version history |
 
 ## The rules we made
 
@@ -38,3 +40,4 @@ Every mistake turned into a rule.
 > 9. **Test like a real player,** with lag too.
 > 10. **Say what hasn't been tested.**
 > 11. **Don't touch the dock** unless asked.
+> 12. **Clean up after every test.**
